@@ -1,15 +1,15 @@
 {
  "title": "NAND Census",
  "source": "IEEE Xplore API (records collected by adc-census)",
- "updated": "2026-10-28",
+ "updated": "2026-11-15",
  "coverage_from": "1997-01",
  "coverage_to": "2026-11",
- "total": 2477,
- "core": 1756,
+ "total": 2480,
+ "core": 1757,
  "by_venue": {
   "EDL": 237,
   "TVLSI": 53,
-  "TED": 326,
+  "TED": 327,
   "TCAS-I": 27,
   "VLSI": 211,
   "IMW": 264,
@@ -25,11 +25,11 @@
  },
  "by_topic": {
   "Unspecified": 151,
-  "Program/erase scheme": 663,
+  "Program/erase scheme": 664,
   "Controller/ECC/SSD": 173,
   "Device/cell": 647,
   "Reliability": 788,
-  "Chip": 588,
+  "Chip": 589,
   "Compute/search": 111,
   "Sensing/page buffer": 142,
   "HV/WL driver": 68,
@@ -43,8 +43,8 @@
   "Samsung": 269,
   "Kioxia/Toshiba": 136,
   "Western Digital": 58,
-  "SK hynix": 111,
+  "SK hynix": 112,
   "Intel/Solidigm": 53
  },
- "last_run_new": 62
+ "last_run_new": 3
 }
