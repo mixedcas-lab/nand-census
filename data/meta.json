@@ -1,12 +1,13 @@
 {
  "title": "NAND Census",
  "source": "IEEE Xplore API (records collected by adc-census)",
- "updated": "2026-12-15",
+ "updated": "2027-01-01",
  "coverage_from": "1997-01",
- "coverage_to": "2026-11",
+ "coverage_to": "2027-01",
  "total": 2489,
  "core": 1764,
  "by_venue": {
+  "JSSC": 82,
   "EDL": 239,
   "TVLSI": 53,
   "ESSCIRC": 9,
@@ -16,7 +17,6 @@
   "IMW": 264,
   "IRPS": 184,
   "ISSCC": 101,
-  "JSSC": 82,
   "SSC-L": 8,
   "IEDM": 207,
   "TCAS-II": 24,
@@ -24,27 +24,27 @@
   "CICC": 8
  },
  "by_topic": {
-  "Unspecified": 151,
+  "Chip": 591,
   "Program/erase scheme": 667,
+  "Unspecified": 151,
   "Controller/ECC/SSD": 173,
   "Reliability": 792,
   "Device/cell": 649,
-  "Chip": 591,
   "Compute/search": 111,
   "Sensing/page buffer": 144,
   "HV/WL driver": 68,
   "I/O interface": 108
  },
  "by_company": {
+  "Western Digital": 59,
+  "Kioxia/Toshiba": 137,
   "YMTC": 22,
   "Other industry": 202,
   "Micron": 89,
   "Macronix": 170,
   "Samsung": 269,
-  "Kioxia/Toshiba": 137,
-  "Western Digital": 59,
   "SK hynix": 112,
   "Intel/Solidigm": 53
  },
- "last_run_new": 9
+ "last_run_new": 0
 }
